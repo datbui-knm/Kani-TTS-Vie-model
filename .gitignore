@@ -10,3 +10,6 @@ wheels/
 .venv
 test1/
 test2/
+*.env
+data/
+*.wav
